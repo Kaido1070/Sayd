@@ -1,0 +1,58 @@
+{
+ "generated_at": "2026-12-05T17:08:11Z",
+ "history_started_at": "2026-10-29T06:05:47Z",
+ "products_known": 39202,
+ "products_active": 35919,
+ "products_delisted": 3283,
+ "seen_last_24h": 35951,
+ "stale_not_seen_since": "2026-12-05T07:08:11Z",
+ "stale_count": 1,
+ "stale_by_dept": {
+  "مستلزمات": 1
+ },
+ "stale_sample": [
+  "MP00007603"
+ ],
+ "last_full_scan": {
+  "started_at": "2026-12-05T16:17:20Z",
+  "finished_at": "2026-12-05T16:40:43Z",
+  "products_seen": 61974,
+  "note": ""
+ },
+ "full_scan_in_progress": null,
+ "search_api_total_last_seen": null,
+ "sitemap": {
+  "urls": 57019,
+  "checked": 28498,
+  "dead_or_blocked": 23427,
+  "not_in_db_unchecked": 0
+ },
+ "price_periods": 128883,
+ "price_changes": 62584,
+ "deals": {
+  "active": 2498,
+  "ended": 1607
+ },
+ "errors_24h": {
+  "pdp 100497471": 2,
+  "pdp 100476598": 2,
+  "pdp 100391573": 2,
+  "pdp 100357574": 2,
+  "pdp MP00072002": 1,
+  "pdp MP00071789": 1,
+  "pdp MP00071761": 1,
+  "pdp MP00071676": 1,
+  "pdp MP00071435": 1,
+  "pdp MP00068071": 1,
+  "pdp MP00067987": 1,
+  "pdp MP00067933": 1,
+  "pdp MP00066485": 1,
+  "pdp MP00066014": 1,
+  "pdp MP00066012": 1,
+  "pdp MP00066010": 1,
+  "pdp MP00065539": 1,
+  "pdp MP00065232": 1,
+  "pdp MP00064379": 1,
+  "pdp MP00063776": 1
+ }
+}
