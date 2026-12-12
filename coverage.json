@@ -1,0 +1,43 @@
+{
+ "generated_at": "2026-12-12T14:04:42Z",
+ "history_started_at": "2026-10-29T06:05:47Z",
+ "products_known": 39906,
+ "products_active": 36458,
+ "products_delisted": 3448,
+ "seen_last_24h": 36470,
+ "stale_not_seen_since": "2026-12-12T04:04:42Z",
+ "stale_count": 0,
+ "stale_by_dept": {},
+ "stale_sample": [],
+ "last_full_scan": {
+  "started_at": "2026-12-12T12:47:15Z",
+  "finished_at": "2026-12-12T13:04:49Z",
+  "products_seen": 62104,
+  "note": ""
+ },
+ "full_scan_in_progress": null,
+ "search_api_total_last_seen": null,
+ "sitemap": {
+  "urls": 57925,
+  "checked": 29377,
+  "dead_or_blocked": 24323,
+  "not_in_db_unchecked": 0
+ },
+ "price_periods": 151705,
+ "price_changes": 78865,
+ "deals": {
+  "active": 2026,
+  "ended": 2440
+ },
+ "errors_24h": {
+  "pdp MP00071753": 1,
+  "pdp MP00026022": 1,
+  "pdp 100315730": 1,
+  "pdp 100310896": 1,
+  "pdp 100310891": 1,
+  "pdp 100310885": 1,
+  "pdp 100310880": 1,
+  "pdp 100310869": 1,
+  "pdp 100201837": 1
+ }
+}
