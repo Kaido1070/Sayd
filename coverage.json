@@ -1,0 +1,54 @@
+{
+ "generated_at": "2026-12-19T12:35:59Z",
+ "history_started_at": "2026-10-29T06:05:47Z",
+ "products_known": 40739,
+ "products_active": 36525,
+ "products_delisted": 4214,
+ "seen_last_24h": 36930,
+ "stale_not_seen_since": "2026-12-19T02:35:59Z",
+ "stale_count": 0,
+ "stale_by_dept": {},
+ "stale_sample": [],
+ "last_full_scan": {
+  "started_at": "2026-12-19T11:17:17Z",
+  "finished_at": "2026-12-19T11:35:57Z",
+  "products_seen": 61014,
+  "note": "pdp MP00086770: بيانات صفحة المنتج غير موجودة"
+ },
+ "full_scan_in_progress": null,
+ "search_api_total_last_seen": null,
+ "sitemap": {
+  "urls": 58509,
+  "checked": 31105,
+  "dead_or_blocked": 25906,
+  "not_in_db_unchecked": 0
+ },
+ "price_periods": 169028,
+ "price_changes": 89719,
+ "deals": {
+  "active": 2388,
+  "ended": 2688
+ },
+ "errors_24h": {
+  "pdp MP00086770": 49,
+  "pdp MP00086899": 1,
+  "pdp MP00086775": 1,
+  "pdp MP00086772": 1,
+  "pdp MP00086768": 1,
+  "pdp MP00071001": 1,
+  "pdp MP00045325": 1,
+  "pdp MP00045316": 1,
+  "pdp MP00045252": 1,
+  "pdp MP00045214": 1,
+  "pdp MP00045040": 1,
+  "pdp MP00044969": 1,
+  "pdp MP00044942": 1,
+  "pdp MP00044939": 1,
+  "pdp MP00044925": 1,
+  "pdp MP00044914": 1,
+  "pdp MP00043389": 1,
+  "pdp MP00043344": 1,
+  "pdp MP00043338": 1,
+  "pdp MP00043314": 1
+ }
+}
